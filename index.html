@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f2e8"><title>Nosso Casamento | J & I</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#inicio"><span class="sun">✿</span> Nosso grande dia</a><nav><a href="#inicio">Início</a><a href="#organizacao">Organização</a><a href="presentes.html">Lista de presentes</a></nav></header>
+<main>
+<section id="inicio" class="hero">
+  <div class="hero-copy"><p class="eyebrow">UMA HISTÓRIA, DOIS CORAÇÕES</p><h1>Jéssica <em>&</em> [Nome dele]</h1><p class="lead">Estamos preparando um dia especial e queremos guardar cada pedacinho dessa caminhada.</p><a class="button" href="#organizacao">Organizar nosso casamento</a></div>
+  <div class="hero-photo"><div class="photo-placeholder">Adicione aqui<br>uma foto de vocês</div><span class="photo-note">Nossa história começa aqui ♡</span></div>
+</section>
+<section class="palette-section"><div><p class="eyebrow">A IDENTIDADE DO NOSSO DIA</p><h2>Uma celebração com a nossa essência</h2><p>Delicadeza, simplicidade e a alegria dos girassóis.</p></div><div class="swatches"><div><i style="background:#f5f0e5"></i><span>Marfim</span></div><div><i style="background:#d7a92f"></i><span>Girassol</span></div><div><i style="background:#657653"></i><span>Verde oliva</span></div><div><i style="background:#b78c65"></i><span>Juta</span></div></div></section>
+<section class="story"><div class="section-heading"><p class="eyebrow">CAPÍTULOS DA NOSSA HISTÓRIA</p><h2>De onde viemos até o nosso sim</h2><p>Troquem os textos e as fotos pelos momentos de vocês.</p></div><div id="timeline" class="timeline">
+<article class="moment"><div class="moment-photo">Foto 1</div><div><span class="date">[Data especial]</span><h3>Quando tudo começou</h3><p>Conte aqui como vocês se conheceram.</p></div></article>
+<article class="moment"><div class="moment-photo">Foto 2</div><div><span class="date">[Data especial]</span><h3>Nossas primeiras memórias</h3><p>Uma viagem, um passeio ou aquele dia inesquecível.</p></div></article>
+<article class="moment"><div class="moment-photo">Foto 3</div><div><span class="date">[Data especial]</span><h3>Escolhendo caminhar juntos</h3><p>Registre um momento importante da trajetória de vocês.</p></div></article>
+<article class="moment"><div class="moment-photo">Foto 4</div><div><span class="date">[Data do pedido]</span><h3>O começo de um novo capítulo</h3><p>E agora estamos preparando o nosso casamento!</p></div></article>
+</div></section>
+<section id="organizacao" class="workspace"><div class="section-heading"><p class="eyebrow">BASTIDORES DO GRANDE DIA</p><h2>Nosso painel de organização</h2><p>Os dados ficam salvos neste navegador. Usem exportar/importar para compartilhar atualizações entre os dispositivos.</p></div>
+<div class="stats"><div class="stat"><span>Convidados</span><strong id="statGuests">0</strong></div><div class="stat"><span>Tarefas pendentes</span><strong id="statTasks">0</strong></div><div class="stat"><span>Gastos registrados</span><strong id="statSpent">R$ 0,00</strong></div></div>
+<div class="tabs"><button class="tab active" data-tab="convidados">Convidados</button><button class="tab" data-tab="tarefas">Tarefas</button><button class="tab" data-tab="gastos">Gastos</button><button class="tab" data-tab="presentes">Presentes</button></div>
+<section class="panel active" id="panel-convidados"><div class="panel-title"><div><h3>Lista de convidados</h3><p>Organizem confirmações e observações.</p></div><button class="button small" id="addGuest">+ Adicionar</button></div><div class="form-row"><input id="guestName" placeholder="Nome do convidado"><select id="guestStatus"><option>Pendente</option><option>Confirmado</option><option>Não poderá ir</option></select><input id="guestNote" placeholder="Observação (opcional)"></div><div class="table-wrap"><table><thead><tr><th>Nome</th><th>Status</th><th>Observação</th><th></th></tr></thead><tbody id="guestRows"></tbody></table></div></section>
+<section class="panel" id="panel-tarefas"><div class="panel-title"><div><h3>O que precisamos fazer</h3><p>Uma etapa de cada vez. Vocês conseguem!</p></div></div><div class="form-row"><input id="taskName" placeholder="Ex.: Escolher lembrancinhas"><input id="taskOwner" placeholder="Responsável"><input id="taskDue" type="date"><button class="button small" id="addTask">Adicionar tarefa</button></div><div id="taskRows" class="task-list"></div></section>
+<section class="panel" id="panel-gastos"><div class="panel-title"><div><h3>Controle de gastos</h3><p>Anotem os pagamentos para acompanhar o orçamento.</p></div></div><div class="form-row"><input id="expenseName" placeholder="Descrição"><input id="expenseValue" type="number" min="0" step="0.01" placeholder="Valor em R$"><input id="expenseDate" type="date"><button class="button small" id="addExpense">Registrar gasto</button></div><div class="budget-line"><span>Orçamento planejado: R$ 8.000,00</span><strong id="budgetRemaining">Restante: R$ 8.000,00</strong></div><div id="expenseRows" class="expense-list"></div></section>
+<section class="panel" id="panel-presentes"><div class="panel-title"><div><h3>Lista de presentes</h3><p>Esta é uma prévia da página que os convidados poderão acessar.</p></div><a class="button small" href="presentes.html">Abrir página pública ↗</a></div><p class="hint">Editem os itens no arquivo <code>presentes.js</code> antes de publicar. A lista pública não mostra os dados privados de organização.</p></section>
+<div class="backup"><div><h3>Dados de vocês</h3><p>Exportem um arquivo de backup e importem no outro computador para manter a organização sincronizada.</p></div><div class="backup-actions"><button class="button outline" id="exportData">Exportar dados</button><label class="button outline file-label">Importar dados<input type="file" id="importData" accept="application/json"></label></div></div>
+</section>
+</main><footer>Feito com carinho para celebrar uma história de amor. <span>🌻</span></footer>
+<script src="app.js"></script>
+</body></html>
